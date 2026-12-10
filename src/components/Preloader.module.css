@@ -1,0 +1,12 @@
+.root { position: fixed; inset: 0; z-index: 4; pointer-events: none; }
+.scene { position: absolute; inset: 0; opacity: 0; overflow: hidden; }
+.canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+.comp { position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; transform-origin: 0 0; }
+.handOuter { position: absolute; left: 0; top: 0; }
+.hand { position: relative; width: 1084.6px; height: 886.2px; }
+.handImg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.press { position: absolute; left: 241.7px; top: 12.35px; width: 98.4px; height: 173.7px; border-radius: 50%; background: rgba(0,0,0,.88); filter: blur(6.7px); mix-blend-mode: soft-light; }
+.counter { position: absolute; left: 50%; transform: translateX(-50%); bottom: calc(53 * var(--u)); color: var(--white);
+  font-size: calc(26 * var(--u)); line-height: 1; letter-spacing: -.03em; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.num { display: inline-block; width: 3.35em; text-align: center; }
+.hidden { position: absolute; width: 0; height: 0; visibility: hidden; }

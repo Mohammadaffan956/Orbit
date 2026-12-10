@@ -1,0 +1,12 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+body { background: var(--night); font-family: var(--sans); font-size: var(--fs-body); line-height: var(--lh-body); font-weight: 400; letter-spacing: -.03em; -webkit-font-smoothing: antialiased; }
+a { color: inherit; text-decoration: none; }
+[data-reveal] { opacity: 0; }
+.trimD, .trimB, .trimS { text-box: trim-both cap alphabetic; }
+@supports not (text-box: trim-both cap alphabetic) {
+  .trimD { margin: -.15em 0 -.14em; }
+  .trimB { margin-block: calc(-3.77 * var(--u)); }
+  .trimS { margin-block: calc(-4.68 * var(--u)); }
+}

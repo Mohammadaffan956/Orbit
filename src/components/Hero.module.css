@@ -1,0 +1,26 @@
+.hero { position: relative; z-index: 1; height: 100svh; color: var(--white); }
+.h1 { position: absolute; left: var(--edge); top: calc(170.55 * var(--u)); display: flex; flex-direction: column; gap: calc(32.35 * var(--u)); white-space: nowrap; font-weight: 400; }
+.line { display: block; font-size: var(--fs-display); letter-spacing: -.04em; line-height: 1; }
+.indent { padding-left: calc(117 * var(--u)); }
+.serif { font-family: var(--serif); font-style: italic; font-size: var(--fs-serif); letter-spacing: -.02em; line-height: 0; }
+.lead { position: absolute; right: var(--edge); top: calc(158 * var(--u)); width: var(--col); }
+.lead p + p { margin-top: calc(25.94 * var(--u)); }
+.demoRow { position: absolute; right: var(--edge); top: calc(281 * var(--u)); width: var(--col); }
+.demo { display: inline-flex; height: calc(47 * var(--u)); transition: transform 200ms var(--ease); }
+.demo:hover { transform: scale(1.03); }
+.demoLabel, .demoCircle { display: inline-flex; align-items: center; justify-content: center; background: var(--white); color: var(--ink); border-radius: 100px; line-height: 1; }
+.demoLabel { padding: 0 calc(18 * var(--u)); }
+.demoCircle { width: calc(47 * var(--u)); }
+.icon { width: calc(11.85 * var(--u)); height: calc(11.85 * var(--u)); }
+.discover { position: absolute; left: var(--edge); bottom: calc(28 * var(--u)); display: flex; align-items: center; gap: calc(12 * var(--u)); }
+.down { width: calc(24 * var(--u)); height: calc(33 * var(--u)); display: grid; place-items: center; background: var(--white); color: var(--ink); border-radius: 100px; font-size: calc(17.2 * var(--u)); line-height: 1; }
+.dtext { font-size: calc(17.2 * var(--u)); letter-spacing: -.04em; line-height: 1; }
+@media (max-width: 1023px) {
+  .hero { height: auto; min-height: 100svh; padding: calc(110 * var(--u)) var(--edge) var(--edge); display: flex; flex-direction: column; align-items: flex-start; }
+  .h1, .lead, .demoRow, .discover { position: static; width: auto; }
+  .h1 { gap: calc(13.5 * var(--u)); }
+  .indent { padding-left: calc(49 * var(--u)); }
+  .lead { margin-top: calc(28 * var(--u)); }
+  .demoRow { margin-top: calc(24 * var(--u)); }
+  .discover { margin-top: calc(32 * var(--u)); }
+}

@@ -1,0 +1,16 @@
+:root {
+  --night: #01030a; --white: #fff; --ink: #161616; --graphite: #3b3b3b;
+  --sky: #6ea8f2; --blue: #4aa3ff; --blue-deep: #0b63f0; --blue-pale: #a9d2ff;
+  --card-top: #f6f6f6; --card-bottom: #eaeaea; --muted: #898989; --rule: #888;
+  --glass: rgba(102,102,102,.3); --glass-button: rgba(255,255,255,.15); --shade: rgba(0,0,0,.15);
+  --glow-core: rgba(214,236,255,.95); --glow-edge: rgba(96,156,255,.45);
+  --sans: "Geist", system-ui, sans-serif; --serif: "Instrument Serif", serif;
+  --ease: cubic-bezier(.22,1,.36,1);
+  --u: min(100vw / 1440, 100svh / 800);
+  --edge: calc(28 * var(--u)); --col: calc(331 * var(--u));
+  --fs-display: calc(115 * var(--u)); --fs-serif: calc(140 * var(--u));
+  --fs-body: calc(15.3 * var(--u)); --lh-body: calc(18.4 * var(--u));
+}
+@media (max-width: 1023px) {
+  :root { --u: min(100vw / 415, 100svh / 760); --edge: calc(20 * var(--u)); --fs-display: calc(48 * var(--u)); --fs-serif: calc(58.5 * var(--u)); }
+}

@@ -1,0 +1,7 @@
+.card { --cu: var(--u); position: relative; width: 100%; height: calc(403 * var(--cu)); color: var(--graphite); }
+.accent { color: var(--white); }
+.bg { position: absolute; inset: 0; width: 100%; height: 100%; display: block; }
+.value { position: absolute; left: calc(28 * var(--cu)); top: calc(34 * var(--cu)); font-family: var(--serif); font-style: italic; font-size: calc(75 * var(--cu)); letter-spacing: -.02em; line-height: 1; }
+.text { position: absolute; left: calc(28 * var(--cu)); top: calc(183 * var(--cu)); width: calc(392 * var(--cu)); font-size: calc(19.2 * var(--cu)); line-height: calc(23 * var(--cu)); letter-spacing: -.03em; }
+.index { position: absolute; right: calc(28 * var(--cu)); bottom: calc(28 * var(--cu)); font-size: calc(19.2 * var(--cu)); letter-spacing: -.03em; line-height: 1; }
+@media (max-width: 1023px) { .card { --cu: calc(100cqw / 448); } }
