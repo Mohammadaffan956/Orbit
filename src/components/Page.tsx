@@ -29,7 +29,7 @@ const revealChars = (tl: gsap.core.Timeline, scope: string, at: number) => {
 };
 
 const setRing = (v: number) => {
-  const r = q("[data-ring]")[0] as SVGElement | undefined;
+  const r = document.querySelector<SVGCircleElement>("[data-ring]");
   r?.style.setProperty("stroke-dasharray", `${(RING_LEN * v) / 100} ${RING_LEN}`);
 };
 
