@@ -23,6 +23,6 @@ export const home = {
       { title: "Company", links: ["About", "Journal", "Contact"] },
       { title: "Legal", links: ["Privacy", "Terms"] },
     ],
-    note: "© 2026 orbit. A fictional brand made for a design demo.",
+    note: "© 2026 orbit. Developed By Mohammad Affan",
   },
 };
